@@ -4,6 +4,7 @@
 
 package io.flutter.plugins.videoplayer.platformview;
 
+import android.annotation.SuppressLint;
 import android.content.Context;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
@@ -54,7 +55,7 @@ public class PlatformViewVideoPlayer extends VideoPlayer {
         asset.getMediaItem(),
         options,
         () -> {
-          ExoPlayer.Builder builder =
+          @SuppressLint("UnsafeOptInUsageError") ExoPlayer.Builder builder =
               new ExoPlayer.Builder(context, new CustomDefaultRenderersFactory(context))
                   .setMediaSourceFactory(asset.getMediaSourceFactory(context));
           return builder.build();

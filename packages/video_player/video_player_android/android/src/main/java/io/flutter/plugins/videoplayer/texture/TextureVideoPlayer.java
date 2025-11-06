@@ -4,6 +4,7 @@
 
 package io.flutter.plugins.videoplayer.texture;
 
+import android.annotation.SuppressLint;
 import android.content.Context;
 import android.view.Surface;
 import androidx.annotation.NonNull;
@@ -55,7 +56,7 @@ public final class TextureVideoPlayer extends VideoPlayer implements SurfaceProd
         asset.getMediaItem(),
         options,
         () -> {
-          ExoPlayer.Builder builder =
+          @SuppressLint("UnsafeOptInUsageError") ExoPlayer.Builder builder =
               new ExoPlayer.Builder(context, new CustomDefaultRenderersFactory(context))
                   .setMediaSourceFactory(asset.getMediaSourceFactory(context));
           return builder.build();
