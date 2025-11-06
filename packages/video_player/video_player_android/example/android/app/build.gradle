@@ -31,6 +31,10 @@ android {
         targetCompatibility = JavaVersion.VERSION_11
     }
 
+    kotlinOptions {
+        jvmTarget = '11' // JavaのtargetCompatibilityと一致させる
+    }
+
     defaultConfig {
         applicationId "io.flutter.plugins.videoplayerexample"
         minSdkVersion flutter.minSdkVersion
