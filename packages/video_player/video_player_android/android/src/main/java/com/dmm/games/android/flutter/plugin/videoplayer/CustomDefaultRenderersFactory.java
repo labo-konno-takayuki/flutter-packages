@@ -1,5 +1,6 @@
 package com.dmm.games.android.flutter.plugin.videoplayer;
 
+import android.annotation.SuppressLint;
 import android.content.Context;
 import android.os.Build;
 import android.os.Handler;
@@ -18,7 +19,7 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Locale;
 
-@UnstableApi
+@SuppressLint("UnsafeOptInUsageError")
 public class CustomDefaultRenderersFactory extends DefaultRenderersFactory {
     @Keep
     private static boolean isForceUseSoftwareDecoder = false;
