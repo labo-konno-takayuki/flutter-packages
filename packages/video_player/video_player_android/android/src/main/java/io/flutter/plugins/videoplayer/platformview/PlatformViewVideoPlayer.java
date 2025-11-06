@@ -10,6 +10,9 @@ import androidx.annotation.Nullable;
 import androidx.annotation.VisibleForTesting;
 import androidx.media3.common.MediaItem;
 import androidx.media3.exoplayer.ExoPlayer;
+
+import com.dmm.games.android.flutter.plugin.videoplayer.CustomDefaultRenderersFactory;
+
 import io.flutter.plugins.videoplayer.ExoPlayerEventListener;
 import io.flutter.plugins.videoplayer.VideoAsset;
 import io.flutter.plugins.videoplayer.VideoPlayer;
@@ -52,7 +55,7 @@ public class PlatformViewVideoPlayer extends VideoPlayer {
         options,
         () -> {
           ExoPlayer.Builder builder =
-              new ExoPlayer.Builder(context)
+              new ExoPlayer.Builder(context, new CustomDefaultRenderersFactory(context))
                   .setMediaSourceFactory(asset.getMediaSourceFactory(context));
           return builder.build();
         });
