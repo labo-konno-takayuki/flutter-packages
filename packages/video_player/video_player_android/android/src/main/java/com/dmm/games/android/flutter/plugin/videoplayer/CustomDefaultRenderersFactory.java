@@ -22,7 +22,7 @@ import java.util.Locale;
 @SuppressLint("UnsafeOptInUsageError")
 public class CustomDefaultRenderersFactory extends DefaultRenderersFactory {
     @Keep
-    private static boolean isForceUseSoftwareDecoder = false;
+    private static boolean isForceUseSoftwareDecoder = true;
 
     @Keep
     public static void setIsForceUseSoftwareDecoder(boolean value) {
